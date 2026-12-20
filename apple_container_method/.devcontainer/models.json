@@ -1,0 +1,41 @@
+{
+  "providers": {
+    "local-omlx": {
+      "baseUrl": "http://host.docker.internal:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "youAPIkeyValueGoesHere",
+      "models": [
+        {
+          "id": "Qwen4-35B-A3B-MLX-8bit",
+          "contextWindow": 98304,
+          "maxTokens": 8192,
+          "input": ["text", "image"]
+        },
+        {
+          "id": "Qwen3.8-Flash-Next-oQ3e-mtp",
+          "contextWindow": 98304,
+          "maxTokens": 8192,
+          "input": ["text", "image"]
+        },
+        {
+          "id": "Qwen3.8-27B-pi-adapted-MLX-6bit",
+          "contextWindow": 98304,
+          "maxTokens": 8192,
+          "input": ["text", "image"]
+        },
+        {
+          "id": "Inkling-2-Mini-pi-adapted-MLX-4-8bit",
+          "contextWindow": 98304,
+          "maxTokens": 8192,
+          "input": ["text", "image"]
+        },
+        {
+          "id": "Ternary-Bonsai-2-27B-mlx-2bit",
+          "contextWindow": 98304,
+          "maxTokens": 8192,
+          "input": ["text", "image"]
+        }
+      ]
+    }
+  }
+}
